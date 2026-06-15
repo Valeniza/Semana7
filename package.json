@@ -13,5 +13,14 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Valeniza/semana7.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Valeniza/semana7/issues"
+  },
+  "homepage": "https://github.com/Valeniza/semana7#readme"
 }
