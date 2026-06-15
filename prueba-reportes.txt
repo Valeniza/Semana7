@@ -1,0 +1,13 @@
+
+
+Respuesta al probar la ruta POST
+{"mensaje":"Reporte registrado","reporte":{"id":1,"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}}
+
+Al realizar esta petición, el servidor nos responde con JSON avisando que el reporte ha sido registrados 
+
+Respuesta al probar la ruta GET
+[{"id":1,"tipo":"Infraestructura","descripcion":"Daño en alumbrado público"}]
+
+Al realizar esta petición, el servidor nos responde con JSON y podemos consultar los reportes que han sido registrados, permitiendo mantener la información organizada 
+Mostrando su id, tipo y descripción
+
