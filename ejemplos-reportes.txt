@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Reparaciones",
+  "descripcion": "Demora en las reparaciones que obstaculizan la vía"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Iluminación",
+  "descripcion":"Poca iluminación para los peatones que viven en el sector "
+}
